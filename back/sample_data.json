@@ -1,0 +1,131 @@
+{
+  "products": [
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1a1a1",
+      "name": "Luxury Sofa",
+      "description": "Elegant and comfortable sofa.",
+      "price": 999.99,
+      "imageUrl": "https://example.com/sofa.jpg",
+      "category": "Living Room",
+      "rating": 4.8,
+      "reviewCount": 12,
+      "features": ["Leather", "Modern Design"],
+      "dimensions": "200x90x100 cm",
+      "material": "Leather",
+      "imageUrls": ["https://example.com/sofa1.jpg", "https://example.com/sofa2.jpg"]
+    },
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1a1a2",
+      "name": "Wooden Table",
+      "description": "Solid wood dining table.",
+      "price": 499.99,
+      "imageUrl": "https://example.com/table.jpg",
+      "category": "Dining Room",
+      "rating": 4.5,
+      "reviewCount": 8,
+      "features": ["Oak Wood", "Handcrafted"],
+      "dimensions": "150x80x75 cm",
+      "material": "Oak Wood",
+      "imageUrls": ["https://example.com/table1.jpg", "https://example.com/table2.jpg"]
+    },
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1a1a3",
+      "name": "Modern Lamp",
+      "description": "Stylish lamp for any room.",
+      "price": 89.99,
+      "imageUrl": "https://example.com/lamp.jpg",
+      "category": "Lighting",
+      "rating": 4.2,
+      "reviewCount": 5,
+      "features": ["LED", "Energy Efficient"],
+      "dimensions": "40x20x20 cm",
+      "material": "Metal",
+      "imageUrls": ["https://example.com/lamp1.jpg", "https://example.com/lamp2.jpg"]
+    },
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1a1a4",
+      "name": "Classic Bed",
+      "description": "Comfortable king size bed.",
+      "price": 799.99,
+      "imageUrl": "https://example.com/bed.jpg",
+      "category": "Bedroom",
+      "rating": 4.7,
+      "reviewCount": 10,
+      "features": ["Memory Foam", "Solid Wood"],
+      "dimensions": "210x180x100 cm",
+      "material": "Wood",
+      "imageUrls": ["https://example.com/bed1.jpg", "https://example.com/bed2.jpg"]
+    },
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1a1a5",
+      "name": "Office Chair",
+      "description": "Ergonomic office chair.",
+      "price": 199.99,
+      "imageUrl": "https://example.com/chair.jpg",
+      "category": "Office",
+      "rating": 4.3,
+      "reviewCount": 7,
+      "features": ["Adjustable", "Lumbar Support"],
+      "dimensions": "120x60x60 cm",
+      "material": "Mesh",
+      "imageUrls": ["https://example.com/chair1.jpg", "https://example.com/chair2.jpg"]
+    }
+  ],
+  "users": [
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1a1b1",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "$2a$10$hashhere",
+      "favorites": ["65a1f1e1a1a1a1a1a1a1a1a1", "65a1f1e1a1a1a1a1a1a1a1a3"],
+      "cart": [
+        { "productId": "65a1f1e1a1a1a1a1a1a1a1a2", "quantity": 2 },
+        { "productId": "65a1f1e1a1a1a1a1a1a1a1a5", "quantity": 1 }
+      ]
+    },
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1a1b2",
+      "username": "jane_smith",
+      "email": "jane@example.com",
+      "password": "$2a$10$hashhere",
+      "favorites": ["65a1f1e1a1a1a1a1a1a1a1a2", "65a1f1e1a1a1a1a1a1a1a1a4"],
+      "cart": [
+        { "productId": "65a1f1e1a1a1a1a1a1a1a1a3", "quantity": 1 }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1c1c1",
+      "productId": "65a1f1e1a1a1a1a1a1a1a1a1",
+      "userId": "65a1f1e1a1a1a1a1a1a1a1b1",
+      "rating": 5,
+      "comment": "Amazing quality!",
+      "createdAt": "2025-12-27T10:00:00Z"
+    },
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1c1c2",
+      "productId": "65a1f1e1a1a1a1a1a1a1a1a2",
+      "userId": "65a1f1e1a1a1a1a1a1a1a1b2",
+      "rating": 4,
+      "comment": "Beautiful table, fits perfectly!",
+      "createdAt": "2025-12-27T11:00:00Z"
+    },
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1c1c3",
+      "productId": "65a1f1e1a1a1a1a1a1a1a1a3",
+      "userId": "65a1f1e1a1a1a1a1a1a1a1b1",
+      "rating": 5,
+      "comment": "Lamp is very bright and stylish.",
+      "createdAt": "2025-12-27T12:00:00Z"
+    },
+    {
+      "_id": "65a1f1e1a1a1a1a1a1a1c1c4",
+      "productId": "65a1f1e1a1a1a1a1a1a1a1a4",
+      "userId": "65a1f1e1a1a1a1a1a1a1a1b2",
+      "rating": 4,
+      "comment": "Bed is comfortable and sturdy.",
+      "createdAt": "2025-12-27T13:00:00Z"
+    }
+  ]
+}
